@@ -101,6 +101,7 @@ PerDiemo strictly implements the statutory mandates of the **Czech Labour Code (
 * 📋 **[Product Roadmap](ROADMAP.md)**: Current capabilities, upcoming milestones, and planned integrations (Pohoda XML, iDoklad, Abra Flexi).
 * 📦 **[Releases](https://github.com/dataquo/PerDiemoEU/releases)**: Official release notes and feature announcements.
 * 💡 **[Issues & Feature Requests](https://github.com/dataquo/PerDiemoEU/issues)**: Submit suggestions, vote on roadmap items, or report statutory rate adjustments.
+* 🏢 **[Crunchbase Organization Profile](https://www.crunchbase.com/organization/perdiemo)**: Verified corporate entity profile for PerDiemo (`DataQuo s.r.o.`, IČO: `08617139`), industry taxonomy, and Google Knowledge Graph anchor.
 
 
 ---
